@@ -1,0 +1,5 @@
+cp config.yaml ~/.config/clash/config.yaml
+使用前:
+export http_proxy=http://127.0.0.1:7890
+export https_proxy=http://127.0.0.1:7890
+配置文件在~/.config/clash/config.yaml

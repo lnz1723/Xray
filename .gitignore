@@ -1,0 +1,28 @@
+# trash / temp
+.Trash-0/
+**/.Trash-0/
+*.tmp
+*.log
+.DS_Store
+
+# nested git repos
+**/.git/
+# checkpoints / weights / large artifacts
+checkpoints/
+**/checkpoints/
+weights/
+**/weights/
+*.pth
+*.pt
+*.ckpt
+*.zip
+.Trash-0/files/downl.zip
+.Trash-0/files/Seem/.git/objects/pack/pack-895f985229018810f237559d813db013030c65c1.pack
+.Trash-0/files/Seem/checkpoints/sam_vit_b_01ec64.pth
+GroundingDINO/weights/groundingdino_swint_ogc.pth
+sam2/.git/objects/pack/pack-3086679eb14a5b8fc03cd0f811ae3d911ef30226.pack
+sam2/checkpoints/sam2.1_hiera_base_plus.pt
+sam2/checkpoints/sam2.1_hiera_large.pt
+sam2/checkpoints/sam2.1_hiera_small.pt
+sam2/checkpoints/sam2.1_hiera_tiny.pt
+pixray实验备份/pixrayall.zip
